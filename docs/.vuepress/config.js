@@ -1,8 +1,10 @@
-const { defaultTheme } = require('@vuepress/theme-default');
-const { socialSharePlugin } = require(`vuepress-plugin-social-share`);
-//const { searchPlugin } = require('@vuepress/plugin-search')
+import { viteBundler } from '@vuepress/bundler-vite';
+import { defaultTheme } from '@vuepress/theme-default';
+import { socialSharePlugin } from 'vuepress-plugin-social-share';
 
-module.exports = {
+export default {
+  // Bundle the theme helper so Vite resolves its @temp imports during SSR.
+  bundler: viteBundler({ viteOptions: { ssr: { noExternal: ['@vuepress/theme-helper'] } } }),
   lang: 'ja-JP',
   title: 'Nimos',
   description: 'A way you use VOICEVOX with OneComme.',
@@ -70,15 +72,7 @@ module.exports = {
 	  }
     ],
   }),
-  plugins: [/*
-    searchPlugin({
-      locales: {
-        '/': {
-          placeholder: '検索',
-        }
-      },
-      maxSuggestions: 15
-	}),*/
+  plugins: [
     socialSharePlugin({
 	  networks: [`twitter`, `telegram`, `reddit`, `pinterest`, `linkedin`, `facebook`, `wechat`, `weibo`, `line`],
 	  email: `user@example.com`,

@@ -1,5 +1,5 @@
 ---
-home: true
+type: home
 title: Home
 heroImage: /assets/hero.png
 actions:
