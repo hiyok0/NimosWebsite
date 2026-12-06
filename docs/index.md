@@ -3,7 +3,7 @@ type: home
 title: Home
 heroImage: /assets/hero.png
 actions:
-  - text: 始める・Get Strated
+  - text: 始める・Get Started
     link: /docs/getting-started/
     type: primary
   - text: 使い方・Docs
@@ -18,14 +18,16 @@ features:
   - title: OSS
     details: 欲しい機能があれば自分でつけちゃおう！
   - title: 出力デバイス
-    details: 特定のアプリに標準入力を流すだけだから、再生デバイスも選べるし、やろうと思えばそれ以外のことにも使えちゃう自由度！
+    details: mpvが検出した再生デバイスをNimosの設定画面から選べます。指定しない場合は自動選択です。
   - title: 実はわんコメ以外でも使えるかもしれない。
-    details: 棒読みちゃんのHTTP形式でのリクエストを模しているため、その形式で送信するアプリの代わりに使える。
-  - title: Linux等でも！？
-    details: Electronが動く環境なら基本機能は大丈夫なはず。（動作確認や想定をあまりしていないため、使うにあたってこうして欲しいとかあれば言ってください。）
+    details: わんコメの「棒読みちゃん連携」や、棒読みちゃんのHTTP連携に対応したほかのアプリからコメントを読み上げられます。
 
 
 ---
+
+::: tip Nimos 0.0.16の変更点
+以前は既定のmpv再生コマンドを変更できましたが、0.0.16ではNimosがmpvを自動で探して起動します。わんコメとの接続手順は[導入ガイド](/docs/getting-started/)をご覧ください。
+:::
 
 ::: tip Join our Discord server!
 [Invitation Link](https://discord.com/invite/veRBTjY8aK)  
