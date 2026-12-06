@@ -1,6 +1,6 @@
 {
   "name": "nimoswebsite",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Docs for Nimos",
   "main": "index.js",
   "type": "module",
